@@ -1,0 +1,30 @@
+{
+  "name": "poml-project",
+  "version": "1.0.0",
+  "description": "Microsoft Prompt Orchestration Markup Language (POML) Project",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node src/test-parser.js"
+  },
+  "keywords": [
+    "poml",
+    "prompt-orchestration",
+    "microsoft",
+    "ai",
+    "workflow"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "yaml": "^2.3.4",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+} 

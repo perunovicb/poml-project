@@ -1,0 +1,54 @@
+# Microsoft Prompt Orchestration Markup Language (POML) Example
+# This is a sample POML file demonstrating basic prompt orchestration
+
+version: "1.0"
+name: "Sample POML Workflow"
+description: "A simple example of POML prompt orchestration"
+
+workflow:
+  - step: "initial_prompt"
+    name: "User Input Analysis"
+    prompt: |
+      Analyze the following user input and determine the intent:
+      {{user_input}}
+    
+    parameters:
+      max_tokens: 150
+      temperature: 0.7
+    
+    output:
+      variable: "intent_analysis"
+      format: "json"
+  
+  - step: "response_generation"
+    name: "Generate Response"
+    prompt: |
+      Based on the intent analysis: {{intent_analysis}}
+      Generate an appropriate response for the user.
+    
+    parameters:
+      max_tokens: 200
+      temperature: 0.8
+    
+    output:
+      variable: "final_response"
+      format: "text"
+
+variables:
+  user_input:
+    type: "string"
+    required: true
+    description: "The user's input text"
+  
+  intent_analysis:
+    type: "object"
+    description: "Analysis of user intent"
+  
+  final_response:
+    type: "string"
+    description: "The generated response"
+
+settings:
+  model: "gpt-4"
+  timeout: 30
+  retry_attempts: 3 
