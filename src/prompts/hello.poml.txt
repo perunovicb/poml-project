@@ -1,0 +1,5 @@
+<poml>
+  <role>You are a friendly teacher.</role>
+  <task>Explain what POML is in one paragraph.</task>
+  <output-format>Keep it simple and under 60 words.</output-format>
+</poml>
